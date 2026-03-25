@@ -1,0 +1,17 @@
+/Library/
+/Temp/
+/Obj/
+/Build/
+/Builds/
+/Logs/
+/UserSettings/
+/.vs/
+/.vscode/
+/cut_the_rope_BurstDebugInformation_DoNotShip/
+/.utmp/
+*.csproj
+*.sln
+*.slnx
+*.apk
+.vsconfig
+

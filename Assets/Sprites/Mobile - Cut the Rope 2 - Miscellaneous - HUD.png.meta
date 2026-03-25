@@ -1,0 +1,1105 @@
+fileFormatVersion: 2
+guid: 418b14c7f80554247a224e9076da18c2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7712291299089562904
+    second: Mobile - Cut the Rope 2 - Miscellaneous - HUD_0
+  - first:
+      213: -4721802940713290590
+    second: Mobile - Cut the Rope 2 - Miscellaneous - HUD_1
+  - first:
+      213: -4410765510128148583
+    second: Mobile - Cut the Rope 2 - Miscellaneous - HUD_2
+  - first:
+      213: -2306013161551577827
+    second: Mobile - Cut the Rope 2 - Miscellaneous - HUD_3
+  - first:
+      213: -6155907577042606241
+    second: Mobile - Cut the Rope 2 - Miscellaneous - HUD_4
+  - first:
+      213: 5628537695347281500
+    second: Mobile - Cut the Rope 2 - Miscellaneous - HUD_5
+  - first:
+      213: 7905387239677016010
+    second: Mobile - Cut the Rope 2 - Miscellaneous - HUD_6
+  - first:
+      213: -4770211466180242532
+    second: Mobile - Cut the Rope 2 - Miscellaneous - HUD_7
+  - first:
+      213: 6206461248152175531
+    second: Mobile - Cut the Rope 2 - Miscellaneous - HUD_8
+  - first:
+      213: -5028770611745320362
+    second: Mobile - Cut the Rope 2 - Miscellaneous - HUD_9
+  - first:
+      213: -7077892226911957302
+    second: Mobile - Cut the Rope 2 - Miscellaneous - HUD_10
+  - first:
+      213: 5692571525294653702
+    second: Mobile - Cut the Rope 2 - Miscellaneous - HUD_11
+  - first:
+      213: 8878449751611351437
+    second: Mobile - Cut the Rope 2 - Miscellaneous - HUD_12
+  - first:
+      213: -2949749935553896236
+    second: Mobile - Cut the Rope 2 - Miscellaneous - HUD_13
+  - first:
+      213: -6004751673277471280
+    second: Mobile - Cut the Rope 2 - Miscellaneous - HUD_14
+  - first:
+      213: -1880539400865144737
+    second: Mobile - Cut the Rope 2 - Miscellaneous - HUD_15
+  - first:
+      213: -5926521259842334887
+    second: Mobile - Cut the Rope 2 - Miscellaneous - HUD_16
+  - first:
+      213: 5640260334679819141
+    second: Mobile - Cut the Rope 2 - Miscellaneous - HUD_17
+  - first:
+      213: -5590332495959493527
+    second: Mobile - Cut the Rope 2 - Miscellaneous - HUD_18
+  - first:
+      213: -1049361857298803200
+    second: Mobile - Cut the Rope 2 - Miscellaneous - HUD_19
+  - first:
+      213: -877700067812966817
+    second: Mobile - Cut the Rope 2 - Miscellaneous - HUD_20
+  - first:
+      213: -7679760074704933852
+    second: Mobile - Cut the Rope 2 - Miscellaneous - HUD_21
+  - first:
+      213: 3140488125983831553
+    second: Mobile - Cut the Rope 2 - Miscellaneous - HUD_22
+  - first:
+      213: -8555055494800139852
+    second: Mobile - Cut the Rope 2 - Miscellaneous - HUD_23
+  - first:
+      213: -5855724534621202946
+    second: Mobile - Cut the Rope 2 - Miscellaneous - HUD_24
+  - first:
+      213: 3336755552513718400
+    second: Mobile - Cut the Rope 2 - Miscellaneous - HUD_25
+  - first:
+      213: -3286447562856550779
+    second: Mobile - Cut the Rope 2 - Miscellaneous - HUD_26
+  - first:
+      213: 238128243656365308
+    second: Mobile - Cut the Rope 2 - Miscellaneous - HUD_27
+  - first:
+      213: -3564457211158341350
+    second: Mobile - Cut the Rope 2 - Miscellaneous - HUD_28
+  - first:
+      213: 8685410929044022264
+    second: Mobile - Cut the Rope 2 - Miscellaneous - HUD_29
+  - first:
+      213: -7559352108620682016
+    second: Mobile - Cut the Rope 2 - Miscellaneous - HUD_30
+  - first:
+      213: -5747655136510107220
+    second: Mobile - Cut the Rope 2 - Miscellaneous - HUD_31
+  - first:
+      213: 8307243499808058716
+    second: Mobile - Cut the Rope 2 - Miscellaneous - HUD_32
+  - first:
+      213: -2497272938856314976
+    second: Mobile - Cut the Rope 2 - Miscellaneous - HUD_33
+  - first:
+      213: -9002668704984834076
+    second: Mobile - Cut the Rope 2 - Miscellaneous - HUD_34
+  - first:
+      213: 9101439110425470565
+    second: Mobile - Cut the Rope 2 - Miscellaneous - HUD_35
+  - first:
+      213: 3111702025064812950
+    second: Mobile - Cut the Rope 2 - Miscellaneous - HUD_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mobile - Cut the Rope 2 - Miscellaneous - HUD_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 200
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e24e69ccef68f490800000000000000
+      internalID: -7712291299089562904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Cut the Rope 2 - Miscellaneous - HUD_1
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 136
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a4b36b1e39c87eb0800000000000000
+      internalID: -4721802940713290590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Cut the Rope 2 - Miscellaneous - HUD_2
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 194
+        width: 108
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99f54454320d9c2c0800000000000000
+      internalID: -4410765510128148583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Cut the Rope 2 - Miscellaneous - HUD_3
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 195
+        width: 69
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1db7525f356fffd0800000000000000
+      internalID: -2306013161551577827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Cut the Rope 2 - Miscellaneous - HUD_4
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 193
+        width: 69
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f576d309ca2d19aa0800000000000000
+      internalID: -6155907577042606241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Cut the Rope 2 - Miscellaneous - HUD_5
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 175
+        width: 604
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5e021076359c1e40800000000000000
+      internalID: 5628537695347281500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Cut the Rope 2 - Miscellaneous - HUD_6
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 178
+        width: 98
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac7bad85fc395bd60800000000000000
+      internalID: 7905387239677016010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Cut the Rope 2 - Miscellaneous - HUD_7
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 198
+        width: 51
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c93d4d6f1fdcccdb0800000000000000
+      internalID: -4770211466180242532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Cut the Rope 2 - Miscellaneous - HUD_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 72
+        width: 22
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba386583f97c12650800000000000000
+      internalID: 6206461248152175531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Cut the Rope 2 - Miscellaneous - HUD_9
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 106
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6521ffda5c7363ab0800000000000000
+      internalID: -5028770611745320362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Cut the Rope 2 - Miscellaneous - HUD_10
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 116
+        width: 108
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ace0a68158646cd90800000000000000
+      internalID: -7077892226911957302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Cut the Rope 2 - Miscellaneous - HUD_11
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 123
+        width: 69
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60101b744a3100f40800000000000000
+      internalID: 5692571525294653702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Cut the Rope 2 - Miscellaneous - HUD_12
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 129
+        width: 58
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8123f05207963b70800000000000000
+      internalID: 8878449751611351437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Cut the Rope 2 - Miscellaneous - HUD_13
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 84
+        width: 82
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d02413ef026017d0800000000000000
+      internalID: -2949749935553896236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Cut the Rope 2 - Miscellaneous - HUD_14
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 81
+        width: 84
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d52dddea26daaca0800000000000000
+      internalID: -6004751673277471280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Cut the Rope 2 - Miscellaneous - HUD_15
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 88
+        width: 98
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f50ae41e06bf6e5e0800000000000000
+      internalID: -1880539400865144737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Cut the Rope 2 - Miscellaneous - HUD_16
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 1
+        width: 178
+        height: 174
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95f0c417054c0cda0800000000000000
+      internalID: -5926521259842334887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Cut the Rope 2 - Miscellaneous - HUD_17
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 91
+        width: 87
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 583015914ea364e40800000000000000
+      internalID: 5640260334679819141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Cut the Rope 2 - Miscellaneous - HUD_18
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 134
+        width: 105
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 964f20ab6362b62b0800000000000000
+      internalID: -5590332495959493527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Cut the Rope 2 - Miscellaneous - HUD_19
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 65
+        width: 116
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0065cd653faef61f0800000000000000
+      internalID: -1049361857298803200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Cut the Rope 2 - Miscellaneous - HUD_20
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 42
+        width: 109
+        height: 92
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5efba64078c1d3f0800000000000000
+      internalID: -877700067812966817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Cut the Rope 2 - Miscellaneous - HUD_21
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 76
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42c2cf2b6e20c6590800000000000000
+      internalID: -7679760074704933852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Cut the Rope 2 - Miscellaneous - HUD_22
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 90
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1063992cf41459b20800000000000000
+      internalID: 3140488125983831553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Cut the Rope 2 - Miscellaneous - HUD_23
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 91
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b91fa6aa56564980800000000000000
+      internalID: -8555055494800139852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Cut the Rope 2 - Miscellaneous - HUD_24
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 45
+        width: 62
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef51d5b8f894cbea0800000000000000
+      internalID: -5855724534621202946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Cut the Rope 2 - Miscellaneous - HUD_25
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 83
+        width: 36
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08874e10f798e4e20800000000000000
+      internalID: 3336755552513718400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Cut the Rope 2 - Miscellaneous - HUD_26
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 60
+        width: 58
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58eacfa9a513462d0800000000000000
+      internalID: -3286447562856550779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Cut the Rope 2 - Miscellaneous - HUD_27
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 69
+        width: 58
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf4102e30600e4300800000000000000
+      internalID: 238128243656365308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Cut the Rope 2 - Miscellaneous - HUD_28
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 24
+        width: 67
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a19d3df3d01888ec0800000000000000
+      internalID: -3564457211158341350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Cut the Rope 2 - Miscellaneous - HUD_29
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 5
+        width: 65
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f3e6f10937c88870800000000000000
+      internalID: 8685410929044022264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Cut the Rope 2 - Miscellaneous - HUD_30
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 53
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ec6091fe49c71790800000000000000
+      internalID: -7559352108620682016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Cut the Rope 2 - Miscellaneous - HUD_31
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 0
+        width: 58
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca1add01b1a3c30b0800000000000000
+      internalID: -5747655136510107220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Cut the Rope 2 - Miscellaneous - HUD_32
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 4
+        width: 54
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5d6bbc03f1494370800000000000000
+      internalID: 8307243499808058716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Cut the Rope 2 - Miscellaneous - HUD_33
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 2
+        width: 80
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a706444e77e75dd0800000000000000
+      internalID: -2497272938856314976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Cut the Rope 2 - Miscellaneous - HUD_34
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 10
+        width: 53
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ef5ad0d288101380800000000000000
+      internalID: -9002668704984834076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Cut the Rope 2 - Miscellaneous - HUD_35
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 3
+        width: 92
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 566e1c146aece4e70800000000000000
+      internalID: 9101439110425470565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Cut the Rope 2 - Miscellaneous - HUD_36
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 13
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6911ada518cfe2b20800000000000000
+      internalID: 3111702025064812950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 16491aeac4870cd4abfdef45b06a0a84
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Mobile - Cut the Rope 2 - Miscellaneous - HUD_0: -7712291299089562904
+      Mobile - Cut the Rope 2 - Miscellaneous - HUD_1: -4721802940713290590
+      Mobile - Cut the Rope 2 - Miscellaneous - HUD_10: -7077892226911957302
+      Mobile - Cut the Rope 2 - Miscellaneous - HUD_11: 5692571525294653702
+      Mobile - Cut the Rope 2 - Miscellaneous - HUD_12: 8878449751611351437
+      Mobile - Cut the Rope 2 - Miscellaneous - HUD_13: -2949749935553896236
+      Mobile - Cut the Rope 2 - Miscellaneous - HUD_14: -6004751673277471280
+      Mobile - Cut the Rope 2 - Miscellaneous - HUD_15: -1880539400865144737
+      Mobile - Cut the Rope 2 - Miscellaneous - HUD_16: -5926521259842334887
+      Mobile - Cut the Rope 2 - Miscellaneous - HUD_17: 5640260334679819141
+      Mobile - Cut the Rope 2 - Miscellaneous - HUD_18: -5590332495959493527
+      Mobile - Cut the Rope 2 - Miscellaneous - HUD_19: -1049361857298803200
+      Mobile - Cut the Rope 2 - Miscellaneous - HUD_2: -4410765510128148583
+      Mobile - Cut the Rope 2 - Miscellaneous - HUD_20: -877700067812966817
+      Mobile - Cut the Rope 2 - Miscellaneous - HUD_21: -7679760074704933852
+      Mobile - Cut the Rope 2 - Miscellaneous - HUD_22: 3140488125983831553
+      Mobile - Cut the Rope 2 - Miscellaneous - HUD_23: -8555055494800139852
+      Mobile - Cut the Rope 2 - Miscellaneous - HUD_24: -5855724534621202946
+      Mobile - Cut the Rope 2 - Miscellaneous - HUD_25: 3336755552513718400
+      Mobile - Cut the Rope 2 - Miscellaneous - HUD_26: -3286447562856550779
+      Mobile - Cut the Rope 2 - Miscellaneous - HUD_27: 238128243656365308
+      Mobile - Cut the Rope 2 - Miscellaneous - HUD_28: -3564457211158341350
+      Mobile - Cut the Rope 2 - Miscellaneous - HUD_29: 8685410929044022264
+      Mobile - Cut the Rope 2 - Miscellaneous - HUD_3: -2306013161551577827
+      Mobile - Cut the Rope 2 - Miscellaneous - HUD_30: -7559352108620682016
+      Mobile - Cut the Rope 2 - Miscellaneous - HUD_31: -5747655136510107220
+      Mobile - Cut the Rope 2 - Miscellaneous - HUD_32: 8307243499808058716
+      Mobile - Cut the Rope 2 - Miscellaneous - HUD_33: -2497272938856314976
+      Mobile - Cut the Rope 2 - Miscellaneous - HUD_34: -9002668704984834076
+      Mobile - Cut the Rope 2 - Miscellaneous - HUD_35: 9101439110425470565
+      Mobile - Cut the Rope 2 - Miscellaneous - HUD_36: 3111702025064812950
+      Mobile - Cut the Rope 2 - Miscellaneous - HUD_4: -6155907577042606241
+      Mobile - Cut the Rope 2 - Miscellaneous - HUD_5: 5628537695347281500
+      Mobile - Cut the Rope 2 - Miscellaneous - HUD_6: 7905387239677016010
+      Mobile - Cut the Rope 2 - Miscellaneous - HUD_7: -4770211466180242532
+      Mobile - Cut the Rope 2 - Miscellaneous - HUD_8: 6206461248152175531
+      Mobile - Cut the Rope 2 - Miscellaneous - HUD_9: -5028770611745320362
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
