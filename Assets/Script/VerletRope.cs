@@ -23,8 +23,10 @@ public class VerletRope : MonoBehaviour
         public Vector2 pos, oldPos;
     }
 
-    void OnValidate()
+    void Start()
     {
+        lr = GetComponent<LineRenderer>();
+
         if (candy != null && !Application.isPlaying)
         {
             // Đảm bảo dây không ngắn hơn khoảng cách thực tế
@@ -32,11 +34,6 @@ public class VerletRope : MonoBehaviour
             if (totalLength < dist) totalLength = dist;
         }
         InitializeRope();
-    }
-
-    void Start()
-    {
-        lr = GetComponent<LineRenderer>();
 
         // Nếu dây đã có node (từ Editor chuyển sang), ta giữ nguyên vị trí đó
         if (nodes == null || nodes.Count == 0)

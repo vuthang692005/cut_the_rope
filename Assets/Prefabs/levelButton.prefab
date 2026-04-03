@@ -255,7 +255,7 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8154798385431473698}
-  m_LocalRotation: {x: -0, y: -0, z: -0.00040062983, w: -0.99999994}
+  m_LocalRotation: {x: 0, y: 0, z: 0.00040147157, w: 0.99999994}
   m_LocalPosition: {x: 0, y: 0, z: 1}
   m_LocalScale: {x: 0.7, y: 0.7, z: 1}
   m_ConstrainProportionsScale: 0
@@ -319,6 +319,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0832493a15d824440857683e794bdb7b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LevelButton
+  panel: {fileID: 0}
   unLock: {fileID: -1969995515, guid: df4ab6719d28548c0b381f0557918f85, type: 3}
   score1: {fileID: 433309002, guid: df4ab6719d28548c0b381f0557918f85, type: 3}
   score2: {fileID: 1527031227, guid: df4ab6719d28548c0b381f0557918f85, type: 3}
